@@ -26,7 +26,7 @@ nav_order: 2
 <ul class="research-list">
   <li>
     <b><a href="/assets/ChelseaZouThesis.pdf">Relational Machines: Multi-Agent Coordination and Reasoning under Partial Information</a></b>
-    <small>Stanford Masters Thesis 2026</small>
+    <small>Masters Thesis 2026</small>
   </li>
   <li>
     <b><a href="https://arxiv.org/pdf/2605.09823">CalBench: Evaluating Coordination–Privacy Trade-offs in Multi-Agent LLMs</a></b>
@@ -56,7 +56,7 @@ nav_order: 2
   </li>
   <li>
     <b><a href="http://arxiv.org/abs/2408.17251">Abstracted Gaussian Prototypes for One-Shot Concept Learning</a></b>
-    <small>Binghamton Senior Honors Thesis 2023</small>
+    <small>Senior Honors Thesis 2023</small>
   </li>
   <li>
     <b><a href="https://dl.acm.org/doi/10.1145/3610978.3640550">A Decision Framework for AR, Dialogue and Eye Gaze to Enhance Human-Robot Collaboration</a></b>
